@@ -1,4 +1,4 @@
-# RS — Red Shirt AI Agent
+# RS — REMOTE SENTINEL AI Agent
 
 > **A local-first AI agent for Windows. Not a chatbot.**
 > RS runs on **your machine** by default (Ollama), reaches for the cloud only when it must,
@@ -375,7 +375,7 @@ MAX_AGENT_STEPS    = 5           # tool rounds per request
 
 | | |
 |---|---|
-| **Name** | RS — Red Shirt AI Agent |
+| **Name** | RS — REMOTE SENTINEL AI Agent |
 | **Version** | 3.0 |
 | **Creator** | MR NOTE |
 | **Platform** | Windows 10/11 |
